@@ -1,0 +1,15 @@
+{
+    "name": "Project Structure Tree Generator",
+    "version": "1.0.0",
+    "description": "A CLI tool to generate a directory tree structure in the terminal.",
+    "author": {
+        "name": "Mohamed Said Ibrahim",
+        "email": "mohamedibrahim713@outlook.com"
+    },
+    "license": "Apache-2.0",
+    "scripts": {
+        "tree": "node scripts/generate-tree.js",
+        "tree:deep": "node scripts/generate-tree.js --max-depth 50",
+        "tree:full": "node scripts/generate-tree.js --hidden true --max-depth 50"
+    }
+}
